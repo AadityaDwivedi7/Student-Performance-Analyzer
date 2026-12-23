@@ -14,7 +14,19 @@ Build: Qt 5.15 or Qt 6 with the Widgets and SQL modules. In the project file, us
 Topics: cpp qt qt6 sqlite desktop-app student-performance data-analysis
 
 #WORKING SCREENSHOTS -> 
-<img width="512" height="402" alt="Screenshot 2026-11-15 145656" src="https://github.com/user-attachments/assets/d49f2fce-7326-431c-a496-0e52fa514b0d" />
+
+
+
+<img width="200" height="200" alt="Screenshot 2026-11-15 145656" src="https://github.com/user-attachments/assets/d49f2fce-7326-431c-a496-0e52fa514b0d" />
+
+<img width="200" height="200" alt="Screenshot 2026-11-15 150652" src="https://github.com/user-attachments/assets/eb2ee0e7-d1fe-48bc-a98d-5ab3827c6494" />
+
+<img width="200" height="200" alt="Screenshot 2026-11-15 150518" src="https://github.com/user-attachments/assets/a686590f-e644-4a2e-821c-e47e074b38d5" />
+
+<img width="200" height="200" alt="Screenshot 2026-11-15 150810" src="https://github.com/user-attachments/assets/fa7abdd0-d43c-4790-ad0e-d3a0c70e1de8" />
+
+
+
 
 
 
