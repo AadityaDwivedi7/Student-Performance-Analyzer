@@ -13,4 +13,4 @@ Build: Qt 5.15 or Qt 6 with the Widgets and SQL modules. In the project file, us
 
 Topics: cpp qt qt6 sqlite desktop-app student-performance data-analysis
 
-I haven't compiled the code in a Qt toolchain, so build it once in Qt Creator before publishing and add a license file if you want one.
+
